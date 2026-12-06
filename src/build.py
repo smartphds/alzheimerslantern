@@ -176,7 +176,7 @@ css += """
 .help .h3 { font-size: 1.3rem; }
 .social a[aria-disabled="true"] { color: var(--muted); text-decoration: none; }
 """
-open(OUT+"/assets/style.css","w").write(css.strip()+"\n")
+# The stylesheet is now built separately from src/theme/lantern.css (npm run css), so it is not written here.
 
 # sitemap
 urls = [("/" if s=="home" else f"/{s}/") for s in pages if s!="404"]
